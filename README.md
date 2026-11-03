@@ -1,4 +1,4 @@
-# Enterprise Active Directory Automation & Hardening Lab
+# Active Directory Deployment and Automation Lab (Microsoft Azure)
 An automated, infrastructure-as-code deployment of a production-grade Active Directory environment hosted on a headless Windows Server 2022 Core instance in Microsoft Azure.
 
 ## Project Overview
